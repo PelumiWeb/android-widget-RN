@@ -1,0 +1,26 @@
+{
+  "name": "android-widgets-example",
+  "version": "0.1.0",
+  "private": true,
+  "main": "index.js",
+  "scripts": {
+    "start": "expo start --dev-client",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "dependencies": {
+    "expo": "54.0.34",
+    "expo-dev-client": "6.0.21",
+    "react": "19.1.0",
+    "react-native": "0.81.5",
+    "react-native-android-widgets": "file:..",
+    "react-native-view-shot": "4.0.3"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.25.2",
+    "@types/react": "~19.1.0",
+    "babel-preset-expo": "54.0.10",
+    "typescript": "~5.9.2"
+  }
+}

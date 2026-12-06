@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "Widgets Example",
+    "slug": "android-widgets-example",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "newArchEnabled": true,
+    "android": {
+      "package": "com.reactnativeandroidwidgets.example"
+    },
+    "ios": {
+      "bundleIdentifier": "com.reactnativeandroidwidgets.example"
+    },
+    "plugins": ["expo-dev-client"]
+  }
+}
