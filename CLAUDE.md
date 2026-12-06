@@ -35,7 +35,7 @@ npm test
 
 The library has two distinct layers that communicate via React Native's native module bridge:
 
-**TypeScript layer (`index.tsx`)** — Public API surface. Exports `AndroidWidgets` (singleton class) with promise-based methods and an `NativeEventEmitter` for lifecycle events. Also exports all TypeScript interfaces (`WidgetConfig`, `WidgetData`, `WidgetComponent`, etc.).
+**TypeScript layer (`src/index.tsx`)** — Public API surface. Exports `AndroidWidgets` (singleton class) with promise-based methods and an `NativeEventEmitter` for lifecycle events. Also exports all TypeScript interfaces (`WidgetConfig`, `WidgetData`, `WidgetComponent`, etc.).
 
 **Java/Android layer** — Implements the native side:
 
