@@ -34,7 +34,7 @@
     "widgets",
     "home-screen"
   ],
-  "repository": "https://github.com/PelumiWeb/react-native-android-widgets",
+  "repository": "https://github.com/PelumiWeb/android-widget-RN",
   "author": "Pelumi Ogundipe (Pelumiogundipe905@gmail.com)",
   "license": "MIT",
   "peerDependencies": {
